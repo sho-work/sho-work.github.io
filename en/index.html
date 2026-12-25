@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoichi Ochi (occhi) CV</title>
+<meta name="description" content="Work experience, talks, open source and articles by Shoichi Ochi (occhi), software engineer">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Shoichi Ochi (occhi) CV">
+<meta property="og:description" content="Work experience, talks, open source and articles by Shoichi Ochi (occhi), software engineer">
+<meta property="og:type" content="profile">
+<link rel="alternate" hreflang="ja" href="https://sho-work.github.io/">
+<link rel="alternate" hreflang="en" href="https://sho-work.github.io/en/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<aside class="side">
+  <img src="https://avatars.githubusercontent.com/u/75824510?v=4&amp;s=192" alt="" width="96" height="96">
+  <p class="handle">occhi</p>
+  <nav aria-label="Contents">
+    <a href="#contact">Contact</a>
+    <a href="#summary">Summary</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#output">Talks and writing</a>
+    <a href="#education">Education</a>
+  </nav>
+</aside>
+
+<main>
+<header>
+  <h1>Shoichi Ochi (occhi)</h1>
+  <p class="updated">Last updated: <time datetime="2026-12-26">December 26, 2026</time> / <a href="../" lang="ja" hreflang="ja">日本語</a></p>
+</header>
+
+<section id="contact">
+<h2>Contact</h2>
+<dl class="facts">
+  <dt>Name</dt><dd>Shoichi Ochi (<span lang="ja">越智 翔一</span>)</dd>
+  <dt>Role</dt><dd>Software Engineer</dd>
+  <dt>GitHub</dt><dd><a href="https://github.com/sho-work">sho-work</a></dd>
+  <dt>X</dt><dd><a href="https://x.com/ochi11181101">@ochi11181101</a></dd>
+  <dt>Slides</dt><dd><a href="https://speakerdeck.com/occhi">Speaker Deck</a></dd>
+  <dt>Articles</dt><dd><a href="https://zenn.dev/ochi_shoichi">Zenn</a>, <a href="https://qiita.com/dekamintv">Qiita</a> (in Japanese)</dd>
+</dl>
+</section>
+
+<section id="summary">
+<h2>Summary</h2>
+<p>I am a web engineer who works mainly with Ruby on Rails and has covered everything from frontend to infrastructure. I have focused on designing for large volumes of data and on investigating performance problems and incidents in production.</p>
+<p>At SmartBank, I am the lead developer of a platform that stores more than 250 million phone number contract history records, and I presented the work at Kaigi on Rails 2026. I am deepening my expertise in databases and distributed systems, and I aim to lead the design of large-scale systems end to end.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="facts">
+  <dt>Languages</dt><dd>Ruby, TypeScript, Go, Rust</dd>
+  <dt>Frameworks</dt><dd>Ruby on Rails, Next.js, Angular</dd>
+  <dt>Databases</dt><dd>MySQL (Aurora MySQL), Cloudflare D1</dd>
+  <dt>Infrastructure</dt><dd>AWS, Google Cloud, Cloudflare Workers, Terraform, Docker, GitHub Actions, CircleCI, Airflow</dd>
+  <dt>AI</dt><dd>Claude API, Claude Agent SDK, OpenAI API, MCP</dd>
+</dl>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<article>
+<h3>SmartBank, Inc.</h3>
+<p class="meta">June 2025 – Present, Software Engineer</p>
+<p>I develop and operate APIs for the mobile app of Onebank, a household budgeting and card payment service.</p>
+<ul>
+  <li><strong>Contract history storage platform</strong> (2025 – Present)
+    <ul>
+      <li>Reworked a design that would have needed 60 billion rows to store every monthly state into a data model that needs about 250 million.</li>
+      <li>Compared Aurora MySQL, DynamoDB and Elasticsearch against the requirements and constraints, and chose the existing Aurora MySQL.</li>
+      <li>Investigated deadlocks caused by parallel bulk upserts and resolved them by changing the transaction isolation level.</li>
+      <li>Cut the records written each month from 250 million to fewer than 5 million, so that even serial writes finish within a day.</li>
+    </ul>
+  </li>
+  <li><strong>Read consistency with read replicas</strong>: Extended the standard Rails feature so that users do not read stale data right after a write.</li>
+</ul>
+</article>
+
+<article>
+<h3>GMO beauty, Inc.</h3>
+<p class="meta">September 2024 – May 2025, Full-stack Engineer</p>
+<p>I designed and introduced infrastructure for <span lang="ja">キレイパスコネクト</span> (Kireipass Connect), and designed and built its frontend and backend.</p>
+<ul>
+  <li><strong>Asynchronous job platform migration</strong>: Moved memory-intensive Sidekiq jobs to Google Cloud Workflows and Cloud Run Jobs. Jobs killed for running out of memory became extremely rare.</li>
+  <li><strong>Job configuration</strong>: Made retries and concurrency configurable through a Ruby DSL, so that other team members could maintain the jobs more easily.</li>
+</ul>
+</article>
+
+<article>
+<h3>ITANDI, Inc.</h3>
+<p class="meta">April 2022 – August 2024, Full-stack Engineer (seconded from GA technologies)</p>
+<p>I led the team building a new application that property management companies use to manage landlord information, while also working on it from design through implementation and release.</p>
+<ul>
+  <li><strong>Team lead</strong>: Assigned tasks to team members and managed the schedule. Documented what I had learned about query tuning and type checking and shared it with the team.</li>
+  <li><strong>Address table normalization</strong>: Planned a migration using double writes and backfills, and carried it out with no downtime.</li>
+  <li><strong>Shared UI components</strong>: Proposed and built shared components such as tables and forms, which reduced development effort.</li>
+  <li><strong>Documentation</strong>: Wrote OpenAPI definitions for every API and setup guides for the development environment, which shortened the time new members needed before they could start developing.</li>
+</ul>
+</article>
+</section>
+
+<section id="output">
+<h2>Talks and writing</h2>
+
+<h3>Talks</h3>
+<p>Except where English slides are noted, the slides are in Japanese and the titles are translations.</p>
+<ul class="dated">
+  <li><time datetime="2026-11">Nov 2026</time><span><a href="https://speakerdeck.com/occhi/appu-rodoyou-ai-ga-kaeru-kaihatsu-no-botorunekku-nani-ga-hayaku-nari-nani-ga-nokoru-no-ka-no-kopi">How AI Changes the Bottlenecks in Development: What Gets Faster and What Remains</a><small>Lightning talks on developer productivity in the AI era</small></span></li>
+  <li><time datetime="2026-11">Nov 2026</time><span><a href="https://speakerdeck.com/occhi/rireki-ga-boudainara-dou-hozon-suru-kaigi-on-rails-toudango-ni-fukamata-deta-sekkei-no-hanashi-1">How Do You Store a Huge History? What I Learned About Data Design After My Kaigi on Rails Talk</a><small>Kaigi on Rails 2026 follow-up meetup</small></span></li>
+  <li><time datetime="2026-10">Oct 2026</time><span><a href="https://speakerdeck.com/occhi/persisting-massive-data-with-rails-designing-for-60-billion-rows-and-fighting-the-bottlenecks-rails-de-idomu-tairyou-deta-eizokuka-600-okuken-o-eizokuka-suru-tame-no-sekkei-to-botorunekku-tono-tatakai">Persisting Massive Data with Rails: Designing for 60 Billion Rows, and Fighting the Bottlenecks</a><small>Kaigi on Rails 2026 (English slides, <a href="https://kaigionrails.org/2026/talks/sho-work/">talk page</a>)</small></span></li>
+  <li><time datetime="2026-10">Oct 2026</time><span><a href="https://speakerdeck.com/occhi/toudan-ha-ii-zo-kaigi-on-rails-ni-toudan-shi-te-okita-3-tsu-no-henka">Give a Talk! Three Things That Changed After I Spoke at Kaigi on Rails</a><small>Kaigi on Rails 2026 community meetup</small></span></li>
+  <li><time datetime="2026-10">Oct 2026</time><span><a href="https://speakerdeck.com/occhi/prevent-concurrency-problems-a-practical-introduction-to-transactions">Prevent Concurrency Problems! A Practical Introduction to Transactions</a><small>PHP Conference Ehime 2026 (English slides)</small></span></li>
+  <li><time datetime="2026-01">Jan 2026</time><span><a href="https://speakerdeck.com/occhi/noizineibawen-ti-wojie-jue-suru-gong-ping-nakiyuingu">Fair Queuing to Solve the Noisy Neighbor Problem</a><small>Gotanda.rb</small></span></li>
+  <li><time datetime="2025-11">Nov 2025</time><span><a href="https://speakerdeck.com/occhi/gao-su-hua-and-kosutoban-jian-github-actionsno-sadopateimanezidorannanobi-jiao">Faster at Half the Cost!? Comparing Third-Party Managed Runners for GitHub Actions</a><small>YAPC::Fukuoka 2025, U29 session</small></span></li>
+  <li><time datetime="2025-11">Nov 2025</time><span><a href="https://speakerdeck.com/occhi/httpziyachi-sugiru-switchbotwozi-zuo-habudedong-kasitexue-bubletong-xin">HTTP Is Too Slow! Learning BLE by Controlling SwitchBot with a Homemade Hub</a><small>KomeKaigi 2025</small></span></li>
+</ul>
+
+<h3>Open source</h3>
+<ul>
+  <li><a href="https://rubygems.org/gems/composite_validator">composite_validator</a>: My gem, an ActiveModel validator that collects errors from associated models into the parent model</li>
+  <li><a href="https://github.com/sds/mock_redis/pull/299">sds/mock_redis #299</a>: Made the <code>set</code> method accept a third positional argument</li>
+  <li><a href="https://github.com/rurema/doctree/pull/2869">rurema/doctree #2869</a>: Updated the description of <code>Time#strftime</code> in the Japanese Ruby reference manual</li>
+</ul>
+
+<h3>Experiments</h3>
+<ul>
+  <li><a href="https://github.com/sho-work/mysql-bulk-upsert-deadlock-lab">mysql-bulk-upsert-deadlock-lab</a>: Reproduces InnoDB deadlocks caused by parallel bulk upserts</li>
+  <li><a href="https://github.com/sho-work/history-precompute-lab">history-precompute-lab</a>: Benchmarks in Ruby and Rust that compare the latency of on-demand and precomputed results</li>
+</ul>
+
+<h3>Articles</h3>
+<ul>
+  <li><a href="https://blog.smartbank.co.jp/entry/2026/01/16/100005">Read-after-write consistency when introducing read replicas</a> (SmartBank tech blog, January 2026, in Japanese)</li>
+  <li><a href="https://zenn.dev/ochi_shoichi/articles/0c3dafd786d832">A summary of nonbinary string data types in MySQL</a> (Zenn, July 2024, in Japanese)</li>
+</ul>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<p>Kyushu Institute of Technology, School of Engineering. Bachelor's degree in electrical and electronic engineering, March 2022</p>
+</section>
+</main>
+</body>
+</html>
