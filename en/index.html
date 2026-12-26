@@ -18,8 +18,8 @@
   <img src="https://avatars.githubusercontent.com/u/75824510?v=4&amp;s=192" alt="" width="96" height="96">
   <p class="handle">occhi</p>
   <nav aria-label="Contents">
-    <a href="#contact">Contact</a>
     <a href="#summary">Summary</a>
+    <a href="#contact">Contact</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
     <a href="#output">Talks and writing</a>
@@ -28,9 +28,13 @@
 </aside>
 
 <main>
-<header>
-  <h1>Shoichi Ochi (occhi)</h1>
-  <p class="updated">Last updated: <time datetime="2026-12-26">December 26, 2026</time> / <a href="../" lang="ja" hreflang="ja">日本語</a></p>
+<header id="summary">
+  <div class="name">
+    <h1>Shoichi Ochi (occhi)</h1>
+    <a class="lang" href="../" lang="ja" hreflang="ja" aria-label="日本語版" title="日本語版"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></a>
+  </div>
+<p>I am a web engineer who works mainly with Ruby on Rails and has covered everything from frontend to infrastructure. I have focused on designing for large volumes of data and on investigating performance problems and incidents in production.</p>
+<p>At SmartBank, I am the lead developer of a platform that stores more than 250 million phone number contract history records, and I presented the work at Kaigi on Rails 2026. I am deepening my expertise in databases and distributed systems, and I aim to lead the design of large-scale systems end to end.</p>
 </header>
 
 <section id="contact">
@@ -45,20 +49,15 @@
 </dl>
 </section>
 
-<section id="summary">
-<h2>Summary</h2>
-<p>I am a web engineer who works mainly with Ruby on Rails and has covered everything from frontend to infrastructure. I have focused on designing for large volumes of data and on investigating performance problems and incidents in production.</p>
-<p>At SmartBank, I am the lead developer of a platform that stores more than 250 million phone number contract history records, and I presented the work at Kaigi on Rails 2026. I am deepening my expertise in databases and distributed systems, and I aim to lead the design of large-scale systems end to end.</p>
-</section>
-
 <section id="skills">
 <h2>Skills</h2>
 <dl class="facts">
-  <dt>Languages</dt><dd>Ruby, TypeScript, Go, Rust</dd>
-  <dt>Frameworks</dt><dd>Ruby on Rails, Next.js, Angular</dd>
+  <dt>Backend</dt><dd>Ruby, Ruby on Rails, Go, Rust</dd>
+  <dt>Frontend</dt><dd>TypeScript, Next.js, Angular</dd>
   <dt>Databases</dt><dd>MySQL (Aurora MySQL), Cloudflare D1</dd>
   <dt>Infrastructure</dt><dd>AWS, Google Cloud, Cloudflare Workers, Terraform, Docker, GitHub Actions, CircleCI, Airflow</dd>
-  <dt>AI</dt><dd>Claude API, Claude Agent SDK, OpenAI API, MCP</dd>
+  <dt>AI (APIs, SDKs)</dt><dd>Claude API, Claude Agent SDK, OpenAI API, MCP</dd>
+  <dt>AI (dev tools)</dt><dd>Claude Code, Devin</dd>
 </dl>
 </section>
 
@@ -84,7 +83,7 @@
 
 <article>
 <h3>GMO beauty, Inc.</h3>
-<p class="meta">September 2024 – May 2025, Full-stack Engineer</p>
+<p class="meta">September 2024 – May 2025, Software Engineer</p>
 <p>I designed and introduced infrastructure for <span lang="ja">キレイパスコネクト</span> (Kireipass Connect), and designed and built its frontend and backend.</p>
 <ul>
   <li><strong>Asynchronous job platform migration</strong>: Moved memory-intensive Sidekiq jobs to Google Cloud Workflows and Cloud Run Jobs. Jobs killed for running out of memory became extremely rare.</li>
@@ -94,7 +93,7 @@
 
 <article>
 <h3>ITANDI, Inc.</h3>
-<p class="meta">April 2022 – August 2024, Full-stack Engineer (seconded from GA technologies)</p>
+<p class="meta">April 2022 – August 2024, Software Engineer (seconded from GA technologies)</p>
 <p>I led the team building a new application that property management companies use to manage landlord information, while also working on it from design through implementation and release.</p>
 <ul>
   <li><strong>Team lead</strong>: Assigned tasks to team members and managed the schedule. Documented what I had learned about query tuning and type checking and shared it with the team.</li>
@@ -110,15 +109,41 @@
 
 <h3>Talks</h3>
 <p>Except where English slides are noted, the slides are in Japanese and the titles are translations.</p>
-<ul class="dated">
-  <li><time datetime="2026-11">Nov 2026</time><span><a href="https://speakerdeck.com/occhi/appu-rodoyou-ai-ga-kaeru-kaihatsu-no-botorunekku-nani-ga-hayaku-nari-nani-ga-nokoru-no-ka-no-kopi">How AI Changes the Bottlenecks in Development: What Gets Faster and What Remains</a><small>Lightning talks on developer productivity in the AI era</small></span></li>
-  <li><time datetime="2026-11">Nov 2026</time><span><a href="https://speakerdeck.com/occhi/rireki-ga-boudainara-dou-hozon-suru-kaigi-on-rails-toudango-ni-fukamata-deta-sekkei-no-hanashi-1">How Do You Store a Huge History? What I Learned About Data Design After My Kaigi on Rails Talk</a><small>Kaigi on Rails 2026 follow-up meetup</small></span></li>
-  <li><time datetime="2026-10">Oct 2026</time><span><a href="https://speakerdeck.com/occhi/persisting-massive-data-with-rails-designing-for-60-billion-rows-and-fighting-the-bottlenecks-rails-de-idomu-tairyou-deta-eizokuka-600-okuken-o-eizokuka-suru-tame-no-sekkei-to-botorunekku-tono-tatakai">Persisting Massive Data with Rails: Designing for 60 Billion Rows, and Fighting the Bottlenecks</a><small>Kaigi on Rails 2026 (English slides, <a href="https://kaigionrails.org/2026/talks/sho-work/">talk page</a>)</small></span></li>
-  <li><time datetime="2026-10">Oct 2026</time><span><a href="https://speakerdeck.com/occhi/toudan-ha-ii-zo-kaigi-on-rails-ni-toudan-shi-te-okita-3-tsu-no-henka">Give a Talk! Three Things That Changed After I Spoke at Kaigi on Rails</a><small>Kaigi on Rails 2026 community meetup</small></span></li>
-  <li><time datetime="2026-10">Oct 2026</time><span><a href="https://speakerdeck.com/occhi/prevent-concurrency-problems-a-practical-introduction-to-transactions">Prevent Concurrency Problems! A Practical Introduction to Transactions</a><small>PHP Conference Ehime 2026 (English slides)</small></span></li>
-  <li><time datetime="2026-01">Jan 2026</time><span><a href="https://speakerdeck.com/occhi/noizineibawen-ti-wojie-jue-suru-gong-ping-nakiyuingu">Fair Queuing to Solve the Noisy Neighbor Problem</a><small>Gotanda.rb</small></span></li>
-  <li><time datetime="2025-11">Nov 2025</time><span><a href="https://speakerdeck.com/occhi/gao-su-hua-and-kosutoban-jian-github-actionsno-sadopateimanezidorannanobi-jiao">Faster at Half the Cost!? Comparing Third-Party Managed Runners for GitHub Actions</a><small>YAPC::Fukuoka 2025, U29 session</small></span></li>
-  <li><time datetime="2025-11">Nov 2025</time><span><a href="https://speakerdeck.com/occhi/httpziyachi-sugiru-switchbotwozi-zuo-habudedong-kasitexue-bubletong-xin">HTTP Is Too Slow! Learning BLE by Controlling SwitchBot with a Homemade Hub</a><small>KomeKaigi 2025</small></span></li>
+<ul class="cards featured">
+  <li>
+    <a href="https://speakerdeck.com/occhi/persisting-massive-data-with-rails-designing-for-60-billion-rows-and-fighting-the-bottlenecks-rails-de-idomu-tairyou-deta-eizokuka-600-okuken-o-eizokuka-suru-tame-no-sekkei-to-botorunekku-tono-tatakai"><img src="../images/kaigi-on-rails-en.jpg" alt="" loading="lazy">Persisting Massive Data with Rails: Designing for 60 Billion Rows, and Fighting the Bottlenecks</a>
+    <small><time datetime="2026-10">Oct 2026</time> Kaigi on Rails 2026 (English slides, <a href="https://kaigionrails.org/2026/talks/sho-work/">talk page</a>)</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/prevent-concurrency-problems-a-practical-introduction-to-transactions"><img src="../images/phpcon-ehime-en.jpg" alt="" loading="lazy">Prevent Concurrency Problems! A Practical Introduction to Transactions</a>
+    <small><time datetime="2026-10">Oct 2026</time> PHP Conference Ehime 2026 (English slides)</small>
+  </li>
+</ul>
+<ul class="cards">
+  <li>
+    <a href="https://speakerdeck.com/occhi/appu-rodoyou-ai-ga-kaeru-kaihatsu-no-botorunekku-nani-ga-hayaku-nari-nani-ga-nokoru-no-ka-no-kopi"><img src="../images/ai-bottleneck.jpg" alt="" loading="lazy">How AI Changes the Bottlenecks in Development: What Gets Faster and What Remains</a>
+    <small><time datetime="2026-11">Nov 2026</time> Lightning talks on developer productivity in the AI era</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/rireki-ga-boudainara-dou-hozon-suru-kaigi-on-rails-toudango-ni-fukamata-deta-sekkei-no-hanashi-1"><img src="../images/history-design.jpg" alt="" loading="lazy">How Do You Store a Huge History? What I Learned About Data Design After My Kaigi on Rails Talk</a>
+    <small><time datetime="2026-11">Nov 2026</time> Kaigi on Rails 2026 follow-up meetup</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/toudan-ha-ii-zo-kaigi-on-rails-ni-toudan-shi-te-okita-3-tsu-no-henka"><img src="../images/three-changes.jpg" alt="" loading="lazy">Give a Talk! Three Things That Changed After I Spoke at Kaigi on Rails</a>
+    <small><time datetime="2026-10">Oct 2026</time> Kaigi on Rails 2026 community meetup</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/noizineibawen-ti-wojie-jue-suru-gong-ping-nakiyuingu"><img src="../images/fair-queuing.jpg" alt="" loading="lazy">Fair Queuing to Solve the Noisy Neighbor Problem</a>
+    <small><time datetime="2026-01">Jan 2026</time> Gotanda.rb</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/gao-su-hua-and-kosutoban-jian-github-actionsno-sadopateimanezidorannanobi-jiao"><img src="../images/github-actions-runners.jpg" alt="" loading="lazy">Faster at Half the Cost!? Comparing Third-Party Managed Runners for GitHub Actions</a>
+    <small><time datetime="2025-11">Nov 2025</time> YAPC::Fukuoka 2025, U29 session</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/httpziyachi-sugiru-switchbotwozi-zuo-habudedong-kasitexue-bubletong-xin"><img src="../images/switchbot-ble.jpg" alt="" loading="lazy">HTTP Is Too Slow! Learning BLE by Controlling SwitchBot with a Homemade Hub</a>
+    <small><time datetime="2025-11">Nov 2025</time> KomeKaigi 2025</small>
+  </li>
 </ul>
 
 <h3>Open source</h3>
@@ -134,10 +159,20 @@
   <li><a href="https://github.com/sho-work/history-precompute-lab">history-precompute-lab</a>: Benchmarks in Ruby and Rust that compare the latency of on-demand and precomputed results</li>
 </ul>
 
-<h3>Articles</h3>
-<ul>
-  <li><a href="https://blog.smartbank.co.jp/entry/2026/01/16/100005">Read-after-write consistency when introducing read replicas</a> (SmartBank tech blog, January 2026, in Japanese)</li>
-  <li><a href="https://zenn.dev/ochi_shoichi/articles/0c3dafd786d832">A summary of nonbinary string data types in MySQL</a> (Zenn, July 2024, in Japanese)</li>
+<h3>Articles and book</h3>
+<ul class="cards">
+  <li>
+    <a href="https://blog.smartbank.co.jp/entry/2026/01/16/100005"><img src="../images/read-replica.jpg" alt="" loading="lazy">Read-after-write consistency when introducing read replicas</a>
+    <small>SmartBank tech blog, January 2026, in Japanese</small>
+  </li>
+  <li>
+    <a href="https://zenn.dev/ochi_shoichi/books/252daa01819885"><img src="../images/rspec-book.jpg" alt="" loading="lazy">Learning How to Think About Testing with RSpec</a>
+    <small>Free book on Zenn, June 2025, in Japanese</small>
+  </li>
+  <li>
+    <a href="https://zenn.dev/ochi_shoichi/articles/0c3dafd786d832"><img src="../images/mysql-string-types.jpg" alt="" loading="lazy">A summary of nonbinary string data types in MySQL</a>
+    <small>Zenn, July 2024, in Japanese</small>
+  </li>
 </ul>
 </section>
 
