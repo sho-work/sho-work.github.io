@@ -18,8 +18,8 @@
   <img src="https://avatars.githubusercontent.com/u/75824510?v=4&amp;s=192" alt="" width="96" height="96">
   <p class="handle">occhi</p>
   <nav aria-label="目次">
-    <a href="#contact">基本情報</a>
     <a href="#summary">概要</a>
+    <a href="#contact">基本情報</a>
     <a href="#skills">スキル</a>
     <a href="#experience">職務経歴</a>
     <a href="#output">登壇・発信</a>
@@ -28,9 +28,13 @@
 </aside>
 
 <main>
-<header>
-  <h1>越智 翔一（occhi）</h1>
-  <p class="updated">最終更新：<time datetime="2026-12-26">2026年12月26日</time>　<a href="en/" lang="en" hreflang="en">English</a></p>
+<header id="summary">
+  <div class="name">
+    <h1>越智 翔一（occhi）</h1>
+    <a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version" title="English version"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></a>
+  </div>
+<p>Ruby on Railsを中心に、フロントエンドからインフラまでを担当してきたWebエンジニアです。大量データの設計と、本番で起きた性能問題や障害の原因調査に取り組んできました。</p>
+<p>現職のスマートバンクでは、2.5億件を超える電話番号の契約履歴を扱う基盤を主担当として設計・開発し、Kaigi on Rails 2026で発表しました。データベースと分散システムの専門性を深め、大規模システム全体の設計を主導できるエンジニアを目指しています。</p>
 </header>
 
 <section id="contact">
@@ -45,20 +49,15 @@
 </dl>
 </section>
 
-<section id="summary">
-<h2>概要</h2>
-<p>Ruby on Railsを中心に、フロントエンドからインフラまでを担当してきたWebエンジニアです。大量データの設計と、本番で起きた性能問題や障害の原因調査に取り組んできました。</p>
-<p>現職のスマートバンクでは、2.5億件を超える電話番号の契約履歴を扱う基盤を主担当として設計・開発し、Kaigi on Rails 2026で発表しました。データベースと分散システムの専門性を深め、大規模システム全体の設計を主導できるエンジニアを目指しています。</p>
-</section>
-
 <section id="skills">
 <h2>スキル</h2>
 <dl class="facts">
-  <dt>言語</dt><dd>Ruby、TypeScript、Go、Rust</dd>
-  <dt>フレームワーク</dt><dd>Ruby on Rails、Next.js、Angular</dd>
+  <dt>バックエンド</dt><dd>Ruby、Ruby on Rails、Go、Rust</dd>
+  <dt>フロントエンド</dt><dd>TypeScript、Next.js、Angular</dd>
   <dt>データベース</dt><dd>MySQL（Aurora MySQL）、Cloudflare D1</dd>
   <dt>インフラ</dt><dd>AWS、Google Cloud、Cloudflare Workers、Terraform、Docker、GitHub Actions、CircleCI、Airflow</dd>
-  <dt>AI</dt><dd>Claude API、Claude Agent SDK、OpenAI API、MCP</dd>
+  <dt>AI（API・SDK）</dt><dd>Claude API、Claude Agent SDK、OpenAI API、MCP</dd>
+  <dt>AI（開発ツール）</dt><dd>Claude Code、Devin</dd>
 </dl>
 </section>
 
@@ -84,7 +83,7 @@
 
 <article>
 <h3>GMOビューティー株式会社</h3>
-<p class="meta">2024年9月〜2025年5月　フルスタックエンジニア</p>
+<p class="meta">2024年9月〜2025年5月　ソフトウェアエンジニア</p>
 <p>「キレイパスコネクト」の開発で、インフラの設計・導入と、フロントエンド・バックエンドの設計・実装を担当しました。</p>
 <ul>
   <li><strong>非同期ジョブ基盤の移行</strong>：メモリ使用量が多いSidekiqのジョブを、Google Cloud WorkflowsとCloud Run Jobsに移しました。メモリ不足で強制終了するジョブは限りなく少なくなりました。</li>
@@ -94,7 +93,7 @@
 
 <article>
 <h3>イタンジ株式会社</h3>
-<p class="meta">2022年4月〜2024年8月　フルスタックエンジニア（GA technologiesから出向）</p>
+<p class="meta">2022年4月〜2024年8月　ソフトウェアエンジニア（GA technologiesから出向）</p>
 <p>不動産管理会社向けの家主情報管理アプリケーションの新規開発で、チームのリードを務めながら、設計から実装、リリースまでを担当しました。</p>
 <ul>
   <li><strong>チームのリード</strong>：メンバーへのタスクの割り振りとスケジュール管理を担当し、クエリチューニングや型検査の知見を文書にまとめてチームに共有しました。</li>
@@ -109,15 +108,41 @@
 <h2>登壇・発信</h2>
 
 <h3>登壇</h3>
-<ul class="dated">
-  <li><time datetime="2026-11">2026年11月</time><span><a href="https://speakerdeck.com/occhi/appu-rodoyou-ai-ga-kaeru-kaihatsu-no-botorunekku-nani-ga-hayaku-nari-nani-ga-nokoru-no-ka-no-kopi">AIが変える開発のボトルネック 〜何が速くなり、何が残るのか〜</a><small>AI時代の開発生産性 LT会</small></span></li>
-  <li><time datetime="2026-11">2026年11月</time><span><a href="https://speakerdeck.com/occhi/rireki-ga-boudainara-dou-hozon-suru-kaigi-on-rails-toudango-ni-fukamata-deta-sekkei-no-hanashi-1">履歴が膨大なら、どう保存する？ 〜Kaigi on Rails登壇後に深まったデータ設計の話〜</a><small>Kaigi on Rails 2026 事後勉強会</small></span></li>
-  <li><time datetime="2026-10">2026年10月</time><span><a href="https://kaigionrails.org/2026/talks/sho-work/">Railsで挑む大量データ永続化 〜600億件を永続化するための設計とボトルネックとの戦い〜</a><small>Kaigi on Rails 2026（<a href="https://speakerdeck.com/occhi/rails-de-idomu-tairyou-deta-eizokuka-600-okuken-o-eizokuka-suru-tame-no-sekkei-to-botorunekku-tono-tatakai">スライド</a>）</small></span></li>
-  <li><time datetime="2026-10">2026年10月</time><span><a href="https://speakerdeck.com/occhi/toudan-ha-ii-zo-kaigi-on-rails-ni-toudan-shi-te-okita-3-tsu-no-henka">登壇はいいぞ！ 〜Kaigi on Railsに登壇して起きた3つの変化〜</a><small>語レ！あふれる想い！Kaigi on Rails 2026</small></span></li>
-  <li><time datetime="2026-10">2026年10月</time><span><a href="https://speakerdeck.com/occhi/heikousei-no-mondai-o-fusege-jissen-toranzakushon-nyuumon">並行性の問題を防げ！実践トランザクション入門</a><small>PHPカンファレンス愛媛2026（<a href="https://speakerdeck.com/occhi/prevent-concurrency-problems-a-practical-introduction-to-transactions">英語版スライド</a>）</small></span></li>
-  <li><time datetime="2026-01">2026年1月</time><span><a href="https://speakerdeck.com/occhi/noizineibawen-ti-wojie-jue-suru-gong-ping-nakiyuingu">ノイジーネイバー問題を解決する 公平なキューイング</a><small>Gotanda.rb</small></span></li>
-  <li><time datetime="2025-11">2025年11月</time><span><a href="https://speakerdeck.com/occhi/gao-su-hua-and-kosutoban-jian-github-actionsno-sadopateimanezidorannanobi-jiao">高速化＆コスト半減！？ GitHub Actionsのサードパーティマネージドランナーの比較</a><small>YAPC::Fukuoka 2025 U29セッション</small></span></li>
-  <li><time datetime="2025-11">2025年11月</time><span><a href="https://speakerdeck.com/occhi/httpziyachi-sugiru-switchbotwozi-zuo-habudedong-kasitexue-bubletong-xin">HTTPじゃ遅すぎる！ SwitchBotを自作ハブで動かして学ぶBLE通信</a><small>KomeKaigi 2025</small></span></li>
+<ul class="cards featured">
+  <li>
+    <a href="https://kaigionrails.org/2026/talks/sho-work/"><img src="images/kaigi-on-rails.jpg" alt="" loading="lazy">Railsで挑む大量データ永続化 〜600億件を永続化するための設計とボトルネックとの戦い〜</a>
+    <small><time datetime="2026-10">2026年10月</time> Kaigi on Rails 2026（<a href="https://speakerdeck.com/occhi/rails-de-idomu-tairyou-deta-eizokuka-600-okuken-o-eizokuka-suru-tame-no-sekkei-to-botorunekku-tono-tatakai">スライド</a>）</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/heikousei-no-mondai-o-fusege-jissen-toranzakushon-nyuumon"><img src="images/phpcon-ehime.jpg" alt="" loading="lazy">並行性の問題を防げ！実践トランザクション入門</a>
+    <small><time datetime="2026-10">2026年10月</time> PHPカンファレンス愛媛2026（<a href="https://speakerdeck.com/occhi/prevent-concurrency-problems-a-practical-introduction-to-transactions">英語版スライド</a>）</small>
+  </li>
+</ul>
+<ul class="cards">
+  <li>
+    <a href="https://speakerdeck.com/occhi/appu-rodoyou-ai-ga-kaeru-kaihatsu-no-botorunekku-nani-ga-hayaku-nari-nani-ga-nokoru-no-ka-no-kopi"><img src="images/ai-bottleneck.jpg" alt="" loading="lazy">AIが変える開発のボトルネック 〜何が速くなり、何が残るのか〜</a>
+    <small><time datetime="2026-11">2026年11月</time> AI時代の開発生産性 LT会</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/rireki-ga-boudainara-dou-hozon-suru-kaigi-on-rails-toudango-ni-fukamata-deta-sekkei-no-hanashi-1"><img src="images/history-design.jpg" alt="" loading="lazy">履歴が膨大なら、どう保存する？ 〜Kaigi on Rails登壇後に深まったデータ設計の話〜</a>
+    <small><time datetime="2026-11">2026年11月</time> Kaigi on Rails 2026 事後勉強会</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/toudan-ha-ii-zo-kaigi-on-rails-ni-toudan-shi-te-okita-3-tsu-no-henka"><img src="images/three-changes.jpg" alt="" loading="lazy">登壇はいいぞ！ 〜Kaigi on Railsに登壇して起きた3つの変化〜</a>
+    <small><time datetime="2026-10">2026年10月</time> 語レ！あふれる想い！Kaigi on Rails 2026</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/noizineibawen-ti-wojie-jue-suru-gong-ping-nakiyuingu"><img src="images/fair-queuing.jpg" alt="" loading="lazy">ノイジーネイバー問題を解決する 公平なキューイング</a>
+    <small><time datetime="2026-01">2026年1月</time> Gotanda.rb</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/gao-su-hua-and-kosutoban-jian-github-actionsno-sadopateimanezidorannanobi-jiao"><img src="images/github-actions-runners.jpg" alt="" loading="lazy">高速化＆コスト半減！？ GitHub Actionsのサードパーティマネージドランナーの比較</a>
+    <small><time datetime="2025-11">2025年11月</time> YAPC::Fukuoka 2025 U29セッション</small>
+  </li>
+  <li>
+    <a href="https://speakerdeck.com/occhi/httpziyachi-sugiru-switchbotwozi-zuo-habudedong-kasitexue-bubletong-xin"><img src="images/switchbot-ble.jpg" alt="" loading="lazy">HTTPじゃ遅すぎる！ SwitchBotを自作ハブで動かして学ぶBLE通信</a>
+    <small><time datetime="2025-11">2025年11月</time> KomeKaigi 2025</small>
+  </li>
 </ul>
 
 <h3>OSS</h3>
@@ -134,9 +159,15 @@
 </ul>
 
 <h3>記事</h3>
-<ul>
-  <li><a href="https://blog.smartbank.co.jp/entry/2026/01/16/100005">リードレプリカ導入時の「書き込み後の読み取り一貫性」</a>（スマートバンクのテックブログ、2026年1月）</li>
-  <li><a href="https://zenn.dev/ochi_shoichi/articles/0c3dafd786d832">MySQLにおける非バイナリ文字列データ型についてまとめる</a>（Zenn、2024年7月）</li>
+<ul class="cards">
+  <li>
+    <a href="https://blog.smartbank.co.jp/entry/2026/01/16/100005"><img src="images/read-replica.jpg" alt="" loading="lazy">リードレプリカ導入時の「書き込み後の読み取り一貫性」</a>
+    <small>スマートバンクのテックブログ、2026年1月</small>
+  </li>
+  <li>
+    <a href="https://zenn.dev/ochi_shoichi/articles/0c3dafd786d832"><img src="images/mysql-string-types.jpg" alt="" loading="lazy">MySQLにおける非バイナリ文字列データ型についてまとめる</a>
+    <small>Zenn、2024年7月</small>
+  </li>
 </ul>
 </section>
 
