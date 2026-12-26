@@ -52,7 +52,11 @@ code { padding: .1em .35em; border-radius: 3px; background: var(--side); font: .
 .cards img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--side); }
 .cards small { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; line-height: 1.6; }
 .cards small a { font-size: inherit; }
-.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 36px; }
+.dated { list-style: none; padding: 0; }
+.dated li { display: grid; grid-template-columns: 7em minmax(0, 1fr); margin: 0; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.dated time { color: var(--muted); font-size: 14px; line-height: 2.1; }
+.dated small { display: block; color: var(--muted); font-size: 14px; }
+.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 20px; }
 .featured li > a { font-size: 18px; font-weight: 600; }
 
 @media (max-width: 760px) {
@@ -66,6 +70,7 @@ code { padding: .1em .35em; border-radius: 3px; background: var(--side); font: .
   .facts { grid-template-columns: 7.5em minmax(0, 1fr); }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
   .featured { grid-template-columns: minmax(0, 1fr); }
+  .dated li, .dated time { display: block; }
 }
 @media print {
   body { display: block; font-size: 11pt; }
