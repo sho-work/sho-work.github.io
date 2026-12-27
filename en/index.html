@@ -71,12 +71,20 @@
 <ul>
   <li><strong>Contract history storage platform</strong> (2025 – Present, project lead)
     <ul>
-      <li>Built agreement among business development, the engineering team and vendors, through to the selection of the data vendor.</li>
-      <li>Reworked a design that would have needed 60 billion rows to store every monthly state into a data model that needs about 250 million.</li>
-      <li>Compared Aurora MySQL, DynamoDB and Elasticsearch against the requirements and constraints, and chose the existing Aurora MySQL.</li>
-      <li>Investigated deadlocks caused by parallel bulk upserts and resolved them by changing the transaction isolation level.</li>
-      <li>Cut the records written each month from 250 million to fewer than 5 million, so that even serial writes finish within a day.</li>
-      <li>Increased gross profit by more than the cost of the purchased data.</li>
+      <li>Vendor selection: Built agreement among business development, the engineering team and vendors, through to the selection of the data vendor.</li>
+      <li>Design
+        <ul>
+          <li>Reworked a design that would have needed 60 billion rows to store every monthly state into a data model that needs about 250 million.</li>
+          <li>Compared Aurora MySQL, DynamoDB and Elasticsearch against the requirements and constraints, and chose the existing Aurora MySQL.</li>
+        </ul>
+      </li>
+      <li>Implementation
+        <ul>
+          <li>Investigated deadlocks caused by parallel bulk upserts and resolved them by changing the transaction isolation level.</li>
+          <li>Cut the records written each month from 250 million to fewer than 5 million, so that even serial writes finish within a day.</li>
+        </ul>
+      </li>
+      <li>Results: After the project was completed, gross profit increased by more than the cost of the purchased data.</li>
     </ul>
   </li>
   <li><strong>Project to win back users of a specific deposit method</strong> (project lead)
