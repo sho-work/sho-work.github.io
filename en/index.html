@@ -34,7 +34,7 @@
     <a class="lang" href="../" lang="ja" hreflang="ja" aria-label="日本語版" title="日本語版"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></a>
   </div>
 <p>I am a web engineer who works mainly with Ruby on Rails and has covered everything from frontend to infrastructure. I have focused on designing for large volumes of data and on investigating performance problems and incidents in production.</p>
-<p>At SmartBank, I am the lead developer of a platform that stores more than 250 million phone number contract history records, and I presented the work at Kaigi on Rails 2026. I am deepening my expertise in databases and distributed systems, and I aim to lead the design of large-scale systems end to end.</p>
+<p>At SmartBank, I lead the project for a platform that stores more than 250 million phone number contract history records, and I presented the work at Kaigi on Rails 2026. I am deepening my expertise in databases and distributed systems, and I aim to lead the design of large-scale systems end to end.</p>
 </header>
 
 <section id="contact">
@@ -69,12 +69,22 @@
 <p class="meta">June 2025 – Present, Server-side Engineer</p>
 <p>I develop and operate APIs for the mobile app of Onebank, a household budgeting and card payment service.</p>
 <ul>
-  <li><strong>Contract history storage platform</strong> (2025 – Present)
+  <li><strong>Contract history storage platform</strong> (project lead)
     <ul>
-      <li>Reworked a design that would have needed 60 billion rows to store every monthly state into a data model that needs about 250 million.</li>
-      <li>Compared Aurora MySQL, DynamoDB and Elasticsearch against the requirements and constraints, and chose the existing Aurora MySQL.</li>
-      <li>Investigated deadlocks caused by parallel bulk upserts and resolved them by changing the transaction isolation level.</li>
-      <li>Cut the records written each month from 250 million to fewer than 5 million, so that even serial writes finish within a day.</li>
+      <li>Vendor selection: Built agreement among business development, the engineering team and vendors, through to the selection of the data vendor.</li>
+      <li>Design
+        <ul>
+          <li>Reworked a design that would have needed 60 billion rows to store every monthly state into a data model that needs about 250 million.</li>
+          <li>Compared Aurora MySQL, DynamoDB and Elasticsearch against the requirements and constraints, and chose the existing Aurora MySQL.</li>
+        </ul>
+      </li>
+      <li>Implementation
+        <ul>
+          <li>Investigated deadlocks caused by parallel bulk upserts and resolved them by changing the transaction isolation level.</li>
+          <li>Cut the records written each month from 250 million to fewer than 5 million, so that even serial writes finish within a day.</li>
+        </ul>
+      </li>
+      <li>Results: After the project was completed, gross profit increased by more than the cost of the purchased data.</li>
     </ul>
   </li>
   <li><strong>Project to win back users of a specific deposit method</strong> (project lead)
